@@ -42,6 +42,7 @@ My work revolves around experimenting with aesthetics, exploring different visua
 | Favourite Colours | Black, White, Red, Brown|
 | Discord | [rotofdivinity] feel free to be friend! |
 | Favourite Song | [Unethical — Faouzia] |
+| MY Only Available Social I Post | Facebook, Instagram, Pinterest |
 
 ---
 
