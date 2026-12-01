@@ -1,128 +1,98 @@
-<div align="center">
-
-<img src="Untitled1110_20261115140517.png" width="100%" alt="Enzo's banner">
-
-<br><br>
-
-# ENZO
-### SACRED ALTAR
-
-*An archive of personal interests, creative pursuits and collected sentiments.*
-
-VOL. 001 · PERSONAL EDITION
-
-✦ ───────────────────── ✦
-
-[ INTRODUCTION ](#i-personal-record) ·
-[ SACRED ALTAR ](#ii-sacred-altar) ·
-[ MUSIC ](#iii-musical-collection) ·
-[ COPYRIGHT ](#iv-copyright--ownership)
-
-</div>
-
----
-
-## I. PERSONAL RECORD
-<a id="i-personal-record"></a>
-
-### THE INDIVIDUAL BEHIND THE ALTAR
-
-Greetings, I'm **Enzo**.
-
-A student and graphic designer with an appreciation for visual storytelling, artistic compositions, literature and music.
-
-I find interest in the details of creative expression, the beauty of visual arrangements and the individuality of things worth remembering.
-
-| ARCHIVAL DETAILS | INFORMATION |
-|:---|:---|
-| Name | Sora |
-| Alias | Enzo |
-| Pronouns | He / She / any |
-| Occupation | Student & Graphic Designer |
-| Nationality | Chinese and a mix of korean |
-| Favourite colours | Black · White · Red |
-| Aesthetic | Vintage · Dark Academia · Editorial |
-| Interests | Graphic design, literature, music and writing |
-| Discord | `rotofdivinity` |
-
----
-
-## II. SACRED ALTAR
-<a id="ii-sacred-altar"></a>
-
-*An assortment of personal interests, artistic inspirations and things that have earned a place in my collection.*
 
 <div align="center">
 
-<img src="e654aba92432017e0bf618ab7de1f310.jpg" width="85%" alt="Sacred Altar animated image">
+<img src="https://github.com/Apotheosisrelic/Apotheosisrelic/blob/main/Untitled1127_20261201152859_polarr_1.jpeg" width="100%">
 
 <br>
 
-<sub>FIG. 001 — A VISUAL REPRESENTATION OF MY INTERESTS</sub>
+# 𝑺𝑨𝑪𝑹𝑬𝑫 𝑨𝑳𝑻𝑨𝑹
+
+**A STUDY IN ART, WORDS & EXISTENCE**
+
+*An archive of personal interests, visual expression and creative pursuits.*
+
+`GRAPHIC DESIGNER` / `CREATIVE ARCHIVE` / `PERSONAL COLLECTION`
 
 </div>
 
-### A. FAVOURITE SERIES
+---
 
-A collection of fictional worlds, narratives and characters I hold in high regard.
+## Ⅰ. ABOUT THE CREATOR
 
-- **01.** Mo dao Zu Shi
-- **02.** Attack On Titan
-- **03.** Tian Guan Ci Fu
+<img align="right" src="70c4bead5d11f6629b32d69bc853c568.gif" width="155">
 
-### B. PERSONAL INTERESTS
+Greetings, and welcome to my personal archive.
 
-- Graphic design and visual compositions.
-- Literature and creative writing.
-- Artistic expression and aesthetics.
-- Fictional characters and storytelling.
+I am **[Enzo]**, a graphic designer with an appreciation for visual storytelling, literature, music and artistic expression.
+
+My work revolves around experimenting with aesthetics, exploring different visual identities and turning ordinary ideas into something meaningful. And currently, i'm having an issue with editing block. This account soon will be updated again.
+
+<br clear="right">
 
 ---
 
-## III. MUSICAL COLLECTION
-<a id="iii-musical-collection"></a>
+## Ⅱ. A LITTLE MORE ABOUT ME
 
-*Melodies that have found their way into my personal collection.*
-
-| NO. | TITLE | ARTIST |
-|:---:|:---|:---|
-| 001 | Unethical | Faouzia |
-| 002 | Line Without a Hook | ricky montgomery |
-| 003 | He's my man | luvcat |
-| 004 | I wanna be Yours | Arctic Monkeys |
-| 005 | Sweather Weather | The Neighbourhood |
+| INFORMATION | DETAILS |
+|:---|:---|
+| Name | [Enzo / Sora] |
+| Sexuality | Pansexual |
+| Pronouns | He / She / Any |
+| Current Status | Not in relationship! |
+| Favourite Colours | Black, White, Red, Brown|
+| Discord | [rotofdivinity] feel free to be friend! |
+| Favourite Song | [Unethical — Faouzia] |
 
 ---
 
-## IV. COPYRIGHT & OWNERSHIP
-<a id="iv-copyright--ownership"></a>
+## Ⅲ. INTERESTS & PURSUITS
 
-### ARTIST'S NOTICE — ALL RIGHTS RESERVED.
-
-I am a **graphic designer**. All original graphic designs, edits, visual compositions and creative works displayed or published by me belong to me unless otherwise credited.
-
-**UNAUTHORIZED USE IS STRICTLY PROHIBITED.**
-
-- No reposting or redistributing my works.
-- No editing, modifying or reproducing my creations.
-- No copying, tracing or claiming my works as your own.
-- No using my designs for personal or commercial purposes without permission.
-- No taking my works for inspiration or reference without consent.
-
-Please respect the time, effort and creativity invested in every creation.
-
-**No permission means no usage.**
+| CATEGORY | INTERESTS |
+|:---|:---|
+| 01 — ART | Graphic Design, Digital Art, Visual Editing |
+| 02 — LITERATURE | Philosophy, Poetry, Classic Literature, Nihilism, Cannibalism |
+| 03 — MUSIC | Chase Atlantic / The neighborhood |
+| 04 — MEDIA | Attack on Titan / Multifandom |
+| 05 — AESTHETICS | Vintage, Dark Academia, Editorial Design |
 
 <div align="center">
 
-✦ ───────────────────── ✦
+*“Art is not merely what the eye perceives, but what the mind preserves.”*
+
+<br>
+
+<img src="Screenshot_20261201_161627_ChatGPT.jpg" width="100%">
+
+</div>
+
+---
+
+## Ⅳ. COPYRIGHT & OWNERSHIP
+
+**ALL RIGHTS RESERVED.**
+
+Every artwork, graphic design, edit, composition and other creative material displayed here belongs to me unless explicitly stated otherwise.
+
+**STRICTLY PROHIBITED WITHOUT MY EXPLICIT PERMISSION:**
+
+- Reposting or redistributing my work.
+- Copying, tracing or reproducing my creations.
+- Editing, modifying or claiming my work as your own.
+- Using my artwork for personal or commercial purposes.
+- Replicating my distinctive designs without consent.
+
+**NO REPOSTING. NO REPRODUCTION. NO UNAUTHORISED USE.**
+
+Please respect the time, effort and originality invested in every creation. Obtain my permission before using or sharing any of my work.
+
+<div align="center">
+
+---
 
 ### THANK YOU FOR VISITING.
 
-*An archive of things created, appreciated and remembered.*
+**© [2026] [Enzo] — ALL RIGHTS RESERVED.**
 
-**ENZO — SACRED ALTAR**
-
-<sub>© All rights reserved.</sub>
+*MADE WITH INTENTION. PRESERVED WITH OWNERSHIP.*
 
 </div>
