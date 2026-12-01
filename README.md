@@ -39,6 +39,7 @@ My work revolves around experimenting with aesthetics, exploring different visua
 | Sexuality | Pansexual |
 | Pronouns | He / She / Any |
 | Current Status | Not in relationship! |
+| Nationality | Chinese with a mix of Korean (speak English only) |
 | Favourite Colours | Black, White, Red, Brown|
 | Discord | [rotofdivinity] feel free to be friend! |
 | Favourite Song | [Unethical — Faouzia] |
@@ -81,6 +82,7 @@ Every artwork, graphic design, edit, composition and other creative material dis
 - Editing, modifying or claiming my work as your own.
 - Using my artwork for personal or commercial purposes.
 - Replicating my distinctive designs without consent.
+- DO NOT feed on AI
 
 **NO REPOSTING. NO REPRODUCTION. NO UNAUTHORISED USE.**
 
