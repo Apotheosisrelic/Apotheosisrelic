@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://github.com/Apotheosisrelic/Apotheosisrelic/blob/main/Untitled1127_20261201152859_polarr_1.jpeg" width="100%">
+<img src="Untitled711_20260118181152_polarr.jpeg" width="100%">
 
 <br>
 
