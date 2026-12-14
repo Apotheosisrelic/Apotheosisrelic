@@ -1,101 +1,107 @@
-
 <div align="center">
 
-<img src="Untitled711_20260118181152_polarr.jpeg" width="100%">
+<!-- BANNER -->
+<img src="Untitled1156_20261214171319.png" width="100%" alt="Banner">
 
-<br>
+<!-- NAVIGATION -->
+<a href="YOUR_ATABOOK_URL">
+<img src="https://img.shields.io/badge/ATABOOK-50C878?style=for-the-badge&labelColor=0d1117">
+</a>
+&nbsp;
+<a href="YOUR_TREE_URL">
+<img src="https://img.shields.io/badge/TREE-50C878?style=for-the-badge&labelColor=0d1117">
+</a>
+&nbsp;
+<a href="YOUR_UMAMIN_URL">
+<img src="https://img.shields.io/badge/UMAMIN-50C878?style=for-the-badge&labelColor=0d1117">
+</a>
 
-# 𝑺𝑨𝑪𝑹𝑬𝑫 𝑨𝑳𝑻𝑨𝑹
-
-**A STUDY IN ART, WORDS & EXISTENCE**
-
-*An archive of personal interests, visual expression and creative pursuits.*
-
-`GRAPHIC DESIGNER` / `CREATIVE ARCHIVE` / `PERSONAL COLLECTION`
+<br><br><br>
 
 </div>
 
----
+<!-- MAIN WRITING -->
+<div align="center">
 
-## Ⅰ. ABOUT THE CREATOR
+<img align="left" width="50%" src="1000103883-ClipSnap.png">
 
-<img align="right" src="70c4bead5d11f6629b32d69bc853c568.gif" width="155">
+<h3>THE EDIBILITY OF EXISTENCE</h3>
 
-Greetings, and welcome to my personal archive.
+<p>
+Perhaps existence is nothing more than an endless banquet of borrowed thoughts and forgotten sentiments. We consume what we cannot comprehend, devour what we cannot possess, and call it knowledge when the remnants become our own. How peculiar, that mankind should hunger for meaning in a world that has never promised to nourish them.
+</p>
+<br clear="left">
+<p align="left">
+There is an elegance in decay, a quiet sophistication in things destined to perish. The moon does not mourn its vanishing light, nor does the desert grieve over buried civilizations. Perhaps we ought to learn from such indifference: to witness without attachment, to feast upon knowledge, and to remain strangers to our own convictions.
+</p>
 
-I am **[Enzo]**, a graphic designer with an appreciation for visual storytelling, literature, music and artistic expression.
+<p align="left">
+And when the final banquet concludes, what shall remain? A forgotten name, a few scattered scriptures, and the remnants of something once considered divine. Even eternity is merely an invention of those reluctant to perish. Let existence consume itself... after all, we were never promised forever, only the peculiar privilege of having existed.
+</p>
 
-My work revolves around experimenting with aesthetics, exploring different visual identities and turning ordinary ideas into something meaningful. And currently, i'm having an issue with editing block. This account soon will be updated again.
+<br>
+
+
+<!-- SMALL ANIMATED QUOTE -->
+
+<img src="https://readme-typing-svg.demolab.com?font=Holmes+London&size=20&duration=3500&pause=1500&color=50C878&center=true&vCenter=true&width=850&lines=Beneath+the+grandeur+of+existence+lies+the+quiet+absurdity+of+being." alt="Animated quote">
+
+<br><br><br>
+
+## INTRODUCTION
+
+</div>
+
+<!-- INTRODUCTION STICKER -->
+<img align="right" width="50%" src="Untitled1157_20261214171744.png" alt="Introduction sticker">
+
+<div align="left">
+
+**NAME:** Enzo / Yohan
+
+**PRONOUNS:** He / Him / They - I'm transmasc (androgynous)
+
+**SEXUALITY:** Pansexual
+
+**NATIONALITY:** 🇨🇳🇰🇷 
+
+**LANGUAGE:** Strictly use ENGLISH
+
+**FAVOURITE COLOUR:** Emerald Green
+
+**HOBBIES:** Writing, Graphic Design, Literature, Sports , Cosplays
+
+**SOCIALS:** Discord : rotofdivinity (feel free to add) only avail in : weibo , pin , IG, RedNote
+
+</div>
 
 <br clear="right">
 
----
+<br>
 
-## Ⅱ. A LITTLE MORE ABOUT ME
-
-| INFORMATION | DETAILS |
-|:---|:---|
-| Name | [Enzo / Sora] |
-| Sexuality | Pansexual |
-| Pronouns | He / She / Any |
-| Current Status | Not in relationship! |
-| Nationality | Chinese with a mix of Korean (speak English only) |
-| Favourite Colours | Black, White, Red, Brown|
-| Discord | [rotofdivinity] feel free to be friend! |
-| Favourite Song | [Unethical — Faouzia] |
-| MY Only Available Social I Post | Facebook, Instagram, Pinterest |
-
----
-
-## Ⅲ. INTERESTS & PURSUITS
-
-| CATEGORY | INTERESTS |
-|:---|:---|
-| 01 — ART | Graphic Design, Digital Art, Visual Editing |
-| 02 — LITERATURE | Philosophy, Poetry, Classic Literature, Nihilism, Cannibalism |
-| 03 — MUSIC | Chase Atlantic / The neighborhood |
-| 04 — MEDIA | Attack on Titan / Multifandom |
-| 05 — AESTHETICS | Vintage, Dark Academia, Editorial Design |
+<!-- COPYRIGHT -->
+<img align="left" width="35%" src="1000103881-ClipSnap.png" alt="Copyright sticker">
 
 <div align="center">
 
-*“Art is not merely what the eye perceives, but what the mind preserves.”*
+### COPYRIGHT & OWNERSHIP
 
-<br>
+All works displayed within this profile belong to their respective creator.
 
-<img src="Screenshot_20261201_161627_ChatGPT.jpg" width="100%">
+Graphic designs are all my work.
+
+Reposting, editing, copying, redistributing or using my work without explicit permission is strictly prohibited.
+
+Please respect the time, effort and originality behind every creation.
 
 </div>
 
----
+<br clear="left">
 
-## Ⅳ. COPYRIGHT & OWNERSHIP
-
-**ALL RIGHTS RESERVED.**
-
-Every artwork, graphic design, edit, composition and other creative material displayed here belongs to me unless explicitly stated otherwise.
-
-**STRICTLY PROHIBITED WITHOUT MY EXPLICIT PERMISSION:**
-
-- Reposting or redistributing my work.
-- Copying, tracing or reproducing my creations.
-- Editing, modifying or claiming my work as your own.
-- Using my artwork for personal or commercial purposes.
-- Replicating my distinctive designs without consent.
-- DO NOT feed on AI
-
-**NO REPOSTING. NO REPRODUCTION. NO UNAUTHORISED USE.**
-
-Please respect the time, effort and originality invested in every creation. Obtain my permission before using or sharing any of my work.
+<br><br>
 
 <div align="center">
 
----
-
-### THANK YOU FOR VISITING.
-
-**© [2026] [Enzo] — ALL RIGHTS RESERVED.**
-
-*MADE WITH INTENTION. PRESERVED WITH OWNERSHIP.*
+<sub>Thank you for visiting.</sub>
 
 </div>
