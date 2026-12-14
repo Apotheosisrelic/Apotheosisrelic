@@ -57,21 +57,21 @@ And when the final banquet concludes, what shall remain? A forgotten name, a few
 
 <div align="left">
 
-**NAME:** Enzo / Yohan
+**NAME :** Enzo / Yohan
 
-**PRONOUNS:** He / Him / They - I'm transmasc (androgynous)
+**PRONOUNS :** He / Him / They - I'm transmasc (androgynous)
 
-**SEXUALITY:** Pansexual
+**SEXUALITY :** Pansexual
 
-**NATIONALITY:** 🇨🇳🇰🇷 
+**NATIONALITY :** 🇨🇳🇰🇷 
 
-**LANGUAGE:** Strictly use ENGLISH
+**LANGUAGE :** Strictly use ENGLISH
 
-**FAVOURITE COLOUR:** Emerald Green
+**FAVOURITE COLOUR:** Red , white , black , brown
 
-**HOBBIES:** Writing, Graphic Design, Literature, Sports , Cosplays
+**HOBBIES :** Writing, Graphic Design, Literature, Sports , Cosplays
 
-**SOCIALS:** Discord : rotofdivinity (feel free to add) only avail in : weibo , pin , IG, RedNote
+**SOCIALS :** Discord : rotofdivinity (feel free to add) only avail in : weibo , pin , IG, RedNote
 
 </div>
 
