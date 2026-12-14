@@ -3,16 +3,18 @@
 <!-- BANNER -->
 <img src="Untitled1156_20261214171319.png" width="100%" alt="Banner">
 
+<br><br>
+
 <!-- NAVIGATION -->
-<a href="YOUR_ATABOOK_URL">
+<a href="https://eucharistblood.atabook.org/">
 <img src="https://img.shields.io/badge/ATABOOK-50C878?style=for-the-badge&labelColor=0d1117">
 </a>
-&nbsp;
-<a href="YOUR_TREE_URL">
+
+<a href="https://decomytree.net/t/yqsnvvhj">
 <img src="https://img.shields.io/badge/TREE-50C878?style=for-the-badge&labelColor=0d1117">
 </a>
-&nbsp;
-<a href="YOUR_UMAMIN_URL">
+
+<a href="https://www.umamin.link/to/enzoism">
 <img src="https://img.shields.io/badge/UMAMIN-50C878?style=for-the-badge&labelColor=0d1117">
 </a>
 
@@ -29,17 +31,15 @@
 
 <p>
 Perhaps existence is nothing more than an endless banquet of borrowed thoughts and forgotten sentiments. We consume what we cannot comprehend, devour what we cannot possess, and call it knowledge when the remnants become our own. How peculiar, that mankind should hunger for meaning in a world that has never promised to nourish them.
-</p>
 <br clear="left">
 <p align="left">
+
 There is an elegance in decay, a quiet sophistication in things destined to perish. The moon does not mourn its vanishing light, nor does the desert grieve over buried civilizations. Perhaps we ought to learn from such indifference: to witness without attachment, to feast upon knowledge, and to remain strangers to our own convictions.
-</p>
 
 <p align="left">
 And when the final banquet concludes, what shall remain? A forgotten name, a few scattered scriptures, and the remnants of something once considered divine. Even eternity is merely an invention of those reluctant to perish. Let existence consume itself... after all, we were never promised forever, only the peculiar privilege of having existed.
-</p>
 
-<br>
+<br><br>
 
 
 <!-- SMALL ANIMATED QUOTE -->
